@@ -18,7 +18,8 @@ services:
         value: https://api.groq.com/openai/v1
       - key: LLM_MODEL
         value: openai/gpt-oss-120b
+      # Backup model is off: gpt-oss-20b failed the held-out test (eval/holdout/RESULTS-backup.md).
       - key: LLM_FALLBACK_MODEL
-        value: openai/gpt-oss-20b
+        value: ""
       - key: LLM_API_KEY
         sync: false

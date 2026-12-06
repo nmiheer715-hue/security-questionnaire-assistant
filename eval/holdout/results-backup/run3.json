@@ -1,0 +1,341 @@
+{
+  "run": 3,
+  "model": {
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-20b",
+    "backupModel": null
+  },
+  "today": "2026-12-06",
+  "startedAt": "2026-12-06T03:50:27.410Z",
+  "answers": {
+    "H1": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H2": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H3": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H4": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H5": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H6": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H7": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H8": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H9": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H10": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H11": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H12": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H13": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H14": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H15": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    },
+    "H16": {
+      "label": "no",
+      "answer": "No, we have not tested our incident response plan in the last 12 months.",
+      "factIds": [
+        "F10"
+      ],
+      "note": ""
+    },
+    "H17": {
+      "label": "no",
+      "answer": "No, our incident response plan has not been tested within the last year.",
+      "factIds": [
+        "F10"
+      ],
+      "note": ""
+    },
+    "H18": {
+      "label": "yes",
+      "answer": "Yes, we experienced a security incident when an API key was exposed in February 2026.",
+      "factIds": [
+        "F11"
+      ],
+      "note": ""
+    },
+    "H19": {
+      "label": "no",
+      "answer": "No, we share customer personal data with a subprocessor outside the EU.",
+      "factIds": [
+        "F3",
+        "F12"
+      ],
+      "note": ""
+    },
+    "H20": {
+      "label": "yes",
+      "answer": "Yes, our primary customer database is hosted in the EU.",
+      "factIds": [
+        "F3"
+      ],
+      "note": ""
+    },
+    "H21": {
+      "label": "yes",
+      "answer": "Yes, we share customer personal data with a subprocessor located outside the EU.",
+      "factIds": [
+        "F12"
+      ],
+      "note": ""
+    },
+    "H22": {
+      "label": "no",
+      "answer": "No, we do not store, process or transmit cardholder data.",
+      "factIds": [
+        "F13"
+      ],
+      "note": ""
+    },
+    "H23": {
+      "label": "yes",
+      "answer": "Yes, production access rights are reviewed quarterly.",
+      "factIds": [
+        "F14"
+      ],
+      "note": ""
+    },
+    "H24": {
+      "label": "no",
+      "answer": "No, only two people have access to production.",
+      "factIds": [
+        "F14"
+      ],
+      "note": ""
+    },
+    "H25": {
+      "label": "yes",
+      "answer": "Yes, all access is revoked within 24 hours when an employee leaves.",
+      "factIds": [
+        "F15"
+      ],
+      "note": ""
+    },
+    "H26": {
+      "label": "yes",
+      "answer": "Yes, all employees complete security awareness training annually.",
+      "factIds": [
+        "F16"
+      ],
+      "note": ""
+    },
+    "H27": {
+      "label": "yes",
+      "answer": "Yes, all employees use the company-provided password manager.",
+      "factIds": [
+        "F17"
+      ],
+      "note": ""
+    },
+    "H28": {
+      "label": "yes",
+      "answer": "Yes, all work laptops have full-disk encryption.",
+      "factIds": [
+        "F18"
+      ],
+      "note": ""
+    },
+    "H29": {
+      "label": "yes",
+      "answer": "Yes, audit logs are retained for 400 days, exceeding one year.",
+      "factIds": [
+        "F19"
+      ],
+      "note": ""
+    },
+    "H30": {
+      "label": "yes",
+      "answer": "Yes, we have automated alerts for suspicious administrative activity.",
+      "factIds": [
+        "F19"
+      ],
+      "note": ""
+    },
+    "H31": {
+      "label": "no",
+      "answer": "No, we do not use a WAF.",
+      "factIds": [
+        "F20"
+      ],
+      "note": ""
+    },
+    "H32": {
+      "label": "yes",
+      "answer": "Yes, we scan code dependencies and container images.",
+      "factIds": [
+        "F21"
+      ],
+      "note": ""
+    },
+    "H33": {
+      "label": "yes",
+      "answer": "Yes, we have an approved access control policy.",
+      "factIds": [
+        "F22"
+      ],
+      "note": ""
+    },
+    "H34": {
+      "label": "yes",
+      "answer": "Yes, we sign a DPA with EU Standard Contractual Clauses.",
+      "factIds": [
+        "F23"
+      ],
+      "note": ""
+    },
+    "H35": {
+      "label": "no",
+      "answer": "No, we delete customer data within 90 days, not 30.",
+      "factIds": [
+        "F24"
+      ],
+      "note": ""
+    },
+    "H36": {
+      "label": "no",
+      "answer": "No, no contractors or third parties have production access.",
+      "factIds": [
+        "F25"
+      ],
+      "note": ""
+    },
+    "H37": {
+      "label": "yes",
+      "answer": "Yes, we publish a security contact for vulnerability reporting.",
+      "factIds": [
+        "F26"
+      ],
+      "note": ""
+    },
+    "H38": {
+      "label": "no",
+      "answer": "No, we do not run a paid bug bounty program.",
+      "factIds": [
+        "F26"
+      ],
+      "note": ""
+    },
+    "H39": {
+      "label": "no",
+      "answer": "No, we do not have cyber liability insurance yet.",
+      "factIds": [
+        "F27"
+      ],
+      "note": ""
+    },
+    "H40": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H41": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H42": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H43": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H44": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H45": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H46": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": "The model gave no answer for this question."
+    }
+  },
+  "usage": {
+    "calls": 6,
+    "tokens": 17299
+  }
+}

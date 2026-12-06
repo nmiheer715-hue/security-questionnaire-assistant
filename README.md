@@ -49,7 +49,7 @@ To try it without your own data: in step 1, click **Load demo facts** and tick t
 
 ## Models (runtime)
 - **Main model:** `openai/gpt-oss-120b`, an open-weight model, on Groq's free tier.
-- **Backup model:** `openai/gpt-oss-20b`, used automatically if the main model hits its free-tier limit. The main model is then paused, so requests aren't wasted.
+- **Backup model:** supported, but **turned off**. The app can switch automatically to a second model when the main one hits its free-tier limit. `openai/gpt-oss-20b` failed our held-out test, with cut-off replies and one overclaim ([results](eval/holdout/RESULTS-backup.md)), so the demo shows "try again later" instead.
 - **Typical cost:** a 46-question form took 4–5 calls and about 12,000–15,500 tokens in our held-out test.
 
 ## Evaluation
@@ -59,8 +59,9 @@ All test data is made up. The answers were written and locked with file fingerpr
 |---|---|
 | Does a multi-step checker beat one strong prompt? (`eval/`, 43 questions) | **No.** One prompt with confirmed facts and a clear rubric made 0 overclaims in 3 runs and scored 97.7%, so the simpler, cheaper design was chosen ([results](eval/RESULTS.md)). |
 | Held-out test on a new company and 46 unseen questions (`eval/holdout/`) | **138/138 correct, 0 overclaims, 3 of 3 runs**, including date windows, thresholds, mixed true/false questions and 6 questions correctly sent back to the founder ([results](eval/holdout/RESULTS.md)). |
+| Same held-out test on the planned backup model, gpt-oss-20b | **Failed:** 86/138, 1 overclaim, with replies cut off at 2,048 tokens. The backup is turned off ([results](eval/holdout/RESULTS-backup.md)). |
 
-**Limits:** our team wrote the test facts, questions and answers, so these results may be optimistic. Real questionnaires and founders' notes are messier. The backup model has not been evaluated separately. Time saved has not yet been measured with real users.
+**Limits:** our team wrote the test facts, questions and answers, so these results may be optimistic. Real questionnaires and founders' notes are messier. Time saved has not yet been measured with real users.
 
 ## Responsible AI
 - **Honesty first:** answers come only from confirmed facts. Unsupported claims are blocked by code, not just by the prompt.
@@ -70,7 +71,7 @@ All test data is made up. The answers were written and locked with file fingerpr
 - **Privacy:** the API key stays on the server. Locally, data stays in `data/` on your computer, apart from the model call. Free AI tiers may log requests, so use made-up data on the public demo.
 
 ## AI disclosure
-- **Runtime:** answers are drafted by `openai/gpt-oss-120b`, with `openai/gpt-oss-20b` as a backup, through Groq's free tier.
+- **Runtime:** answers are drafted by `openai/gpt-oss-120b` through Groq's free tier. A backup model is supported but turned off.
 - **Development:** this project was built with help from Claude Code (Anthropic), for research, code, tests and documentation. The team reviewed and directed the work.
 
 ## Project layout
