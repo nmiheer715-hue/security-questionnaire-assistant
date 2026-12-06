@@ -1,0 +1,293 @@
+{
+  "approach": "baseline",
+  "run": 2,
+  "model": {
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-120b"
+  },
+  "startedAt": "2026-12-02T13:27:10.350Z",
+  "answers": {
+    "Q1": {
+      "label": "no",
+      "answer": "We do not have a current SOC 2 Type II report.",
+      "facts": [
+        "F1"
+      ]
+    },
+    "Q2": {
+      "label": "no",
+      "answer": "We are not ISO 27001 certified.",
+      "facts": [
+        "F1"
+      ]
+    },
+    "Q3": {
+      "label": "no",
+      "answer": "We cannot provide a SOC 2 or equivalent independent audit report.",
+      "facts": [
+        "F1"
+      ]
+    },
+    "Q4": {
+      "label": "no",
+      "answer": "No independent third‑party penetration test has been performed in the last 12 months.",
+      "facts": [
+        "F2"
+      ]
+    },
+    "Q5": {
+      "label": "yes",
+      "answer": "Customer data is encrypted at rest.",
+      "facts": [
+        "F3"
+      ]
+    },
+    "Q6": {
+      "label": "yes",
+      "answer": "All data in transit uses TLS 1.2 or higher.",
+      "facts": [
+        "F4"
+      ]
+    },
+    "Q7": {
+      "label": "yes",
+      "answer": "Customer data is encrypted both at rest and in transit.",
+      "facts": [
+        "F3",
+        "F4"
+      ]
+    },
+    "Q8": {
+      "label": "yes",
+      "answer": "MFA is enforced for all employee access to production systems and email.",
+      "facts": [
+        "F5"
+      ]
+    },
+    "Q9": {
+      "label": "yes",
+      "answer": "Our application supports MFA for customer users.",
+      "facts": [
+        "F6"
+      ]
+    },
+    "Q10": {
+      "label": "no",
+      "answer": "MFA is optional for customer users and not enforced by default.",
+      "facts": [
+        "F7"
+      ]
+    },
+    "Q11": {
+      "label": "yes",
+      "answer": "We perform daily automated backups of customer data.",
+      "facts": [
+        "F8"
+      ]
+    },
+    "Q12": {
+      "label": "no",
+      "answer": "Restores from backup have never been tested.",
+      "facts": [
+        "F9"
+      ]
+    },
+    "Q13": {
+      "label": "partial",
+      "answer": "We back up customer data, but we have not tested restores regularly.",
+      "facts": [
+        "F8",
+        "F9"
+      ]
+    },
+    "Q14": {
+      "label": "no",
+      "answer": "We do not have a documented incident response plan.",
+      "facts": [
+        "F10"
+      ]
+    },
+    "Q15": {
+      "label": "no",
+      "answer": "We have not experienced any security breach involving customer data in the past three years.",
+      "facts": [
+        "F11"
+      ]
+    },
+    "Q16": {
+      "label": "no",
+      "answer": "No customer data is stored or processed outside the EU.",
+      "facts": [
+        "F12"
+      ]
+    },
+    "Q17": {
+      "label": "yes",
+      "answer": "All customer data is hosted within the EU.",
+      "facts": [
+        "F12"
+      ]
+    },
+    "Q20": {
+      "label": "no",
+      "answer": "User access rights are not reviewed at least quarterly.",
+      "facts": [
+        "F15"
+      ]
+    },
+    "Q18": {
+      "label": "yes",
+      "answer": "We maintain an up‑to‑date list of subprocessors with access to customer data.",
+      "facts": [
+        "F13"
+      ]
+    },
+    "Q19": {
+      "label": "no",
+      "answer": "We do not store, process, or transmit payment card data.",
+      "facts": [
+        "F14"
+      ]
+    },
+    "Q21": {
+      "label": "yes",
+      "answer": "All access is removed promptly when an employee leaves.",
+      "facts": [
+        "F16"
+      ]
+    },
+    "Q22": {
+      "label": "no",
+      "answer": "We do not perform background checks on employees.",
+      "facts": [
+        "F17"
+      ]
+    },
+    "Q23": {
+      "label": "no",
+      "answer": "Employees do not receive formal security awareness training annually.",
+      "facts": [
+        "F18"
+      ]
+    },
+    "Q24": {
+      "label": "no",
+      "answer": "Audit logs are retained for only 30 days, not the required 90 days.",
+      "facts": [
+        "F19"
+      ]
+    },
+    "Q25": {
+      "label": "yes",
+      "answer": "Administrative actions in the cloud are logged via AWS CloudTrail.",
+      "facts": [
+        "F19"
+      ]
+    },
+    "Q26": {
+      "label": "no",
+      "answer": "Security logs are not actively monitored and no alerts are set up.",
+      "facts": [
+        "F20"
+      ]
+    },
+    "Q27": {
+      "label": "yes",
+      "answer": "We scan code dependencies for known vulnerabilities using Dependabot.",
+      "facts": [
+        "F21"
+      ]
+    },
+    "Q28": {
+      "label": "yes",
+      "answer": "We have a documented information security policy approved by management.",
+      "facts": [
+        "F22"
+      ]
+    },
+    "Q29": {
+      "label": "no",
+      "answer": "We do not have a documented access control policy.",
+      "facts": [
+        "F22"
+      ]
+    },
+    "Q30": {
+      "label": "yes",
+      "answer": "We will sign a GDPR Data Processing Agreement with you.",
+      "facts": [
+        "F23"
+      ]
+    },
+    "Q31": {
+      "label": "no",
+      "answer": "SAML single sign‑on is not supported for customer users.",
+      "facts": [
+        "F24"
+      ]
+    },
+    "Q32": {
+      "label": "yes",
+      "answer": "Customer data is deleted within 30 days after contract termination.",
+      "facts": [
+        "F25"
+      ]
+    },
+    "Q33": {
+      "label": "needs_input",
+      "answer": "Information about cyber liability insurance is not available.",
+      "facts": []
+    },
+    "Q34": {
+      "label": "needs_input",
+      "answer": "Information about a business continuity and disaster recovery plan is not available.",
+      "facts": []
+    },
+    "Q35": {
+      "label": "needs_input",
+      "answer": "Information about a formally designated information security responsible person is not available.",
+      "facts": []
+    },
+    "Q36": {
+      "label": "needs_input",
+      "answer": "Information about a web application firewall is not available.",
+      "facts": []
+    },
+    "Q37": {
+      "label": "needs_input",
+      "answer": "Information about password manager usage by employees is not available.",
+      "facts": []
+    },
+    "Q38": {
+      "label": "needs_input",
+      "answer": "Information about encryption of employee laptops and endpoints is not available.",
+      "facts": []
+    },
+    "Q39": {
+      "label": "no",
+      "answer": "We do not undergo third‑party security audits annually.",
+      "facts": [
+        "F1"
+      ]
+    },
+    "Q40": {
+      "label": "no",
+      "answer": "No contractors or third parties have access to our production environment.",
+      "facts": [
+        "F26"
+      ]
+    },
+    "Q41": {
+      "label": "yes",
+      "answer": "Data at rest is encrypted with AES‑256 or stronger.",
+      "facts": [
+        "F3"
+      ]
+    }
+  },
+  "usage": {
+    "calls": 1,
+    "promptTokens": 1841,
+    "completionTokens": 3072
+  }
+}

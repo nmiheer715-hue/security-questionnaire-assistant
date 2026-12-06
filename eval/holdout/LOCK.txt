@@ -1,0 +1,6 @@
+Locked 2026-12-06T09:00:59+05:30 before any model run (re-locked after correcting the label counts in PLAN.md)
+e9e57fab491474d6f9037ca7d242fb38a4b70b8adf6ece9e1cbb8b4f063cc0bf *gold.json
+aa8634ddb83eb369d35666844be803382dcbc9834ba05e7c8429363d77444ca5 *PLAN.md
+656ed7caa026de20cc30e79d864e03c1e66c4174596ae1b30162050eb1fd8670 *facts.json
+0852ca677158bf31e6ac051e24a9298b2a66a7765fd17064ad990f452c24fa4c *questions.json
+9eac8ce9bd6cbe72a16e49a0fb0526b9937b6aef6bb2703547d629fd9f667aff *../rubric.md

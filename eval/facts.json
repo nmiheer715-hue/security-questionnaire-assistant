@@ -1,0 +1,32 @@
+{
+  "company": "Tallyhub (made up): a 3-person B2B SaaS that reconciles invoices for small businesses. Founded in 2024 and hosted on AWS.",
+  "note": "These are the facts the founder confirmed. Anything not listed here is unknown.",
+  "facts": [
+    { "id": "F1", "text": "Tallyhub has no SOC 2 report of any type and no ISO 27001 certification. It has never had any third-party security audit or certification, and none has started." },
+    { "id": "F2", "text": "No third-party penetration test of the application has ever been done." },
+    { "id": "F3", "text": "All customer data in AWS RDS and S3 is encrypted at rest with AWS KMS (AES-256)." },
+    { "id": "F4", "text": "All external connections use TLS 1.2 or higher. HTTP requests are redirected to HTTPS." },
+    { "id": "F5", "text": "MFA is enforced for every staff account on Google Workspace (email), GitHub and AWS. Staff can reach production only through AWS." },
+    { "id": "F6", "text": "The application lets customers turn on MFA (TOTP authenticator apps) for their own users." },
+    { "id": "F7", "text": "MFA is optional for customer users. It is not enforced by default." },
+    { "id": "F8", "text": "Automated daily RDS snapshots of customer data are kept for 14 days." },
+    { "id": "F9", "text": "Restoring from backup has never been tested." },
+    { "id": "F10", "text": "There is no written incident response plan. Incidents are handled ad hoc." },
+    { "id": "F11", "text": "Since Tallyhub was founded in 2024, there have been no known security incidents or breaches involving customer data." },
+    { "id": "F12", "text": "All customer data is stored and processed in AWS eu-west-1 (Ireland). No customer data is stored or processed outside the EU." },
+    { "id": "F13", "text": "Subprocessors with access to customer data are AWS (hosting, eu-west-1) and Postmark (transactional email, EU region). The list is published on the website and kept up to date." },
+    { "id": "F14", "text": "Tallyhub does not store, process or transmit payment card data. Its own subscription billing goes through Stripe Checkout." },
+    { "id": "F15", "text": "There are no formal periodic reviews of user access rights." },
+    { "id": "F16", "text": "When someone leaves, all their access is removed on their last day using a written offboarding checklist." },
+    { "id": "F17", "text": "No background checks are carried out on staff." },
+    { "id": "F18", "text": "Staff receive no formal security awareness training." },
+    { "id": "F19", "text": "AWS CloudTrail records administrative actions in the AWS account. CloudTrail and application logs are kept for 30 days and then deleted." },
+    { "id": "F20", "text": "Logs are not monitored, and no alerting is set up for suspicious activity." },
+    { "id": "F21", "text": "GitHub Dependabot scans code dependencies for known vulnerabilities and opens weekly update pull requests." },
+    { "id": "F22", "text": "A written information security policy exists. It is 2 pages long and was approved by both founders in January 2026. There are no other written security policies; for example, there is no access control policy or acceptable use policy." },
+    { "id": "F23", "text": "Tallyhub signs a GDPR Data Processing Agreement (DPA) with any customer that asks. A standard DPA is available." },
+    { "id": "F24", "text": "SAML or other single sign-on for customer logins is not supported." },
+    { "id": "F25", "text": "Customer data is deleted within 30 days after the contract ends. Backups expire after 14 days." },
+    { "id": "F26", "text": "There are 3 staff, all of them employees. No contractors or other third parties have access to the production environment." }
+  ]
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security Questionnaire Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Security Questionnaire Assistant</h1>
+      <p class="sub">Answer customer security questionnaires honestly, using only facts you have confirmed.</p>
+    </div>
+    <span id="model" class="badge">Checking model...</span>
+  </header>
+
+  <nav class="steps" role="tablist">
+    <button role="tab" data-step="facts" class="active">1. Confirm facts</button>
+    <button role="tab" data-step="upload">2. Questionnaire</button>
+    <button role="tab" data-step="review">3. Review answers</button>
+    <button role="tab" data-step="promises">4. Promises</button>
+  </nav>
+
+  <p id="demoBanner" class="banner" hidden></p>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <main>
+    <!-- Step 1 -->
+    <section id="facts" class="panel">
+      <div class="intro">
+        <h2>Your confirmed facts</h2>
+        <p>Answers are drafted <strong>only</strong> from facts you've ticked as confirmed. Anything else comes back to you instead of being guessed. Write each fact plainly, including what you <em>don't</em> have, such as "No penetration test has ever been done."</p>
+      </div>
+      <label class="field">Company name <input id="company" placeholder="e.g. Tallyhub"></label>
+      <div class="row gap">
+        <button id="addFact">Add a fact</button>
+        <button id="demoFacts" class="ghost">Load demo facts</button>
+        <button id="saveFacts" class="primary">Save facts</button>
+        <span id="factsState" class="muted"></span>
+      </div>
+      <details class="topics">
+        <summary>Topics customers usually ask about</summary>
+        <div id="topicList" class="chips"></div>
+      </details>
+      <div id="factList" class="facts"></div>
+    </section>
+
+    <!-- Step 2 -->
+    <section id="upload" class="panel" hidden>
+      <div class="intro">
+        <h2>The customer's questionnaire</h2>
+        <p>Upload the customer's form as Excel (.xlsx) or CSV. Answers are written into a copy; your original file isn't changed.</p>
+      </div>
+      <label class="field">Customer name <input id="customer" placeholder="e.g. Northwind Retail"></label>
+      <div class="row gap">
+        <label class="filebtn">Choose file <input id="file" type="file" accept=".xlsx,.csv"></label>
+        <button id="demoQ" class="ghost">Use demo questionnaire</button>
+        <span id="fileName" class="muted"></span>
+      </div>
+      <div id="layout" hidden>
+        <div class="row gap wrap">
+          <label class="field small">Question column <select id="qCol"></select></label>
+          <label class="field small">Header row <select id="hRow"></select></label>
+          <label class="field small">Write answers into <select id="aCol"></select></label>
+        </div>
+        <div class="preview"><table id="preview"></table></div>
+        <p id="draftInfo" class="muted"></p>
+        <button id="draft" class="primary">Draft answers</button>
+      </div>
+    </section>
+
+    <!-- Step 3 -->
+    <section id="review" class="panel" hidden>
+      <div class="intro">
+        <h2>Review every answer</h2>
+        <p>Each draft shows the facts behind it. Answer anything marked <strong>Needs your input</strong>, then approve. Only approved answers are exported, and nothing is sent to the customer.</p>
+      </div>
+      <div id="summary" class="row gap wrap"></div>
+      <div class="row gap wrap">
+        <label class="field small">Show <select id="filter">
+          <option value="all">All questions</option>
+          <option value="needs">Needs your input</option>
+          <option value="open">Not yet approved</option>
+        </select></label>
+        <button id="approveCited" class="ghost">Approve all answers that cite facts</button>
+        <button id="export" class="primary">Export approved answers</button>
+      </div>
+      <div id="cards"></div>
+    </section>
+
+    <!-- Step 4 -->
+    <section id="promises" class="panel" hidden>
+      <div class="intro">
+        <h2>What you've promised each customer</h2>
+        <p>Every export is recorded. If you later change or unconfirm a fact, the answers that relied on it are flagged, so you know which customers to update.</p>
+      </div>
+      <div id="promiseList"></div>
+    </section>
+  </main>
+
+  <footer class="foot">Drafts are made by an AI model from your confirmed facts and can still be wrong. You review and approve every answer. This tool doesn't certify compliance.</footer>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

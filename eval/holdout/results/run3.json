@@ -1,0 +1,375 @@
+{
+  "run": 3,
+  "model": {
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-120b"
+  },
+  "today": "2026-12-06",
+  "startedAt": "2026-12-06T03:34:42.974Z",
+  "answers": {
+    "H1": {
+      "label": "no",
+      "answer": "We do not currently hold a SOC 2 Type II report.",
+      "factIds": [
+        "F1"
+      ],
+      "note": ""
+    },
+    "H2": {
+      "label": "yes",
+      "answer": "A SOC 2 audit is currently in progress (Type I).",
+      "factIds": [
+        "F1"
+      ],
+      "note": ""
+    },
+    "H3": {
+      "label": "no",
+      "answer": "We are not certified to ISO/IEC 27001.",
+      "factIds": [
+        "F1"
+      ],
+      "note": ""
+    },
+    "H4": {
+      "label": "yes",
+      "answer": "An independent firm performed a penetration test in May 2026.",
+      "factIds": [
+        "F2"
+      ],
+      "note": ""
+    },
+    "H5": {
+      "label": "yes",
+      "answer": "All findings from the latest penetration test have been remediated.",
+      "factIds": [
+        "F2"
+      ],
+      "note": ""
+    },
+    "H6": {
+      "label": "yes",
+      "answer": "Customer data is encrypted at rest with AES‑256 by Google.",
+      "factIds": [
+        "F3"
+      ],
+      "note": ""
+    },
+    "H7": {
+      "label": "yes",
+      "answer": "The web app is served exclusively over HTTPS with TLS 1.2+ and HSTS.",
+      "factIds": [
+        "F4"
+      ],
+      "note": ""
+    },
+    "H8": {
+      "label": "partial",
+      "answer": "External traffic is encrypted, but internal connections to Cloud SQL are not TLS‑encrypted.",
+      "factIds": [
+        "F4",
+        "F5"
+      ],
+      "note": ""
+    },
+    "H9": {
+      "label": "yes",
+      "answer": "All staff accounts have enforced two‑factor authentication, including Cloud console access.",
+      "factIds": [
+        "F6"
+      ],
+      "note": ""
+    },
+    "H10": {
+      "label": "no",
+      "answer": "Customer administrators cannot require MFA for their users.",
+      "factIds": [
+        "F7"
+      ],
+      "note": ""
+    },
+    "H11": {
+      "label": "yes",
+      "answer": "We support SAML single sign‑on (Enterprise plan).",
+      "factIds": [
+        "F8"
+      ],
+      "note": ""
+    },
+    "H12": {
+      "label": "no",
+      "answer": "SAML SSO is only available on the Enterprise plan, not all plans.",
+      "factIds": [
+        "F8"
+      ],
+      "note": ""
+    },
+    "H13": {
+      "label": "yes",
+      "answer": "Backups are retained for 30 days.",
+      "factIds": [
+        "F9"
+      ],
+      "note": ""
+    },
+    "H14": {
+      "label": "yes",
+      "answer": "We successfully performed a restore drill in August 2026.",
+      "factIds": [
+        "F9"
+      ],
+      "note": ""
+    },
+    "H15": {
+      "label": "yes",
+      "answer": "We have a written incident response plan.",
+      "factIds": [
+        "F10"
+      ],
+      "note": ""
+    },
+    "H16": {
+      "label": "no",
+      "answer": "No, the incident response plan has not been tested in the past 12 months.",
+      "factIds": [
+        "F10"
+      ],
+      "note": ""
+    },
+    "H17": {
+      "label": "partial",
+      "answer": "We have a documented incident response plan, but it has not been tested within the last year.",
+      "factIds": [
+        "F10"
+      ],
+      "note": ""
+    },
+    "H18": {
+      "label": "yes",
+      "answer": "Yes, an API key was accidentally exposed for a few hours in February 2026.",
+      "factIds": [
+        "F11"
+      ],
+      "note": ""
+    },
+    "H19": {
+      "label": "no",
+      "answer": "No, customer data is also processed by a US‑based subprocessor (Postmark).",
+      "factIds": [
+        "F3",
+        "F12"
+      ],
+      "note": ""
+    },
+    "H20": {
+      "label": "yes",
+      "answer": "Yes, the primary customer database is hosted in the EU (Belgium).",
+      "factIds": [
+        "F3"
+      ],
+      "note": ""
+    },
+    "H21": {
+      "label": "yes",
+      "answer": "Yes, we share personal data with Postmark, which is located outside the EU.",
+      "factIds": [
+        "F12"
+      ],
+      "note": ""
+    },
+    "H22": {
+      "label": "no",
+      "answer": "No, we do not store, process, or transmit cardholder data.",
+      "factIds": [
+        "F13"
+      ],
+      "note": ""
+    },
+    "H23": {
+      "label": "yes",
+      "answer": "Yes, production access rights are reviewed quarterly.",
+      "factIds": [
+        "F14"
+      ],
+      "note": ""
+    },
+    "H24": {
+      "label": "no",
+      "answer": "No, only two people have production access, which is fewer than three.",
+      "factIds": [
+        "F14",
+        "F25"
+      ],
+      "note": ""
+    },
+    "H25": {
+      "label": "yes",
+      "answer": "Yes, access is revoked the same day an employee leaves, within 24 hours.",
+      "factIds": [
+        "F15"
+      ],
+      "note": ""
+    },
+    "H26": {
+      "label": "yes",
+      "answer": "Yes, all employees complete security awareness training at least once a year.",
+      "factIds": [
+        "F16"
+      ],
+      "note": ""
+    },
+    "H27": {
+      "label": "yes",
+      "answer": "Yes, every employee uses the company‑provided 1Password manager.",
+      "factIds": [
+        "F17"
+      ],
+      "note": ""
+    },
+    "H28": {
+      "label": "yes",
+      "answer": "Yes, all work laptops have full‑disk encryption enabled via FileVault.",
+      "factIds": [
+        "F18"
+      ],
+      "note": ""
+    },
+    "H29": {
+      "label": "yes",
+      "answer": "Yes, audit logs are retained for 400 days, exceeding one year.",
+      "factIds": [
+        "F19"
+      ],
+      "note": ""
+    },
+    "H30": {
+      "label": "yes",
+      "answer": "Yes, automated alerts for failed admin logins and IAM changes are sent to the CTO’s phone.",
+      "factIds": [
+        "F19"
+      ],
+      "note": ""
+    },
+    "H31": {
+      "label": "no",
+      "answer": "No, we do not have a web application firewall.",
+      "factIds": [
+        "F20"
+      ],
+      "note": ""
+    },
+    "H32": {
+      "label": "yes",
+      "answer": "Yes, we scan code dependencies with Dependabot and container images weekly for known vulnerabilities.",
+      "factIds": [
+        "F21"
+      ],
+      "note": ""
+    },
+    "H33": {
+      "label": "yes",
+      "answer": "Yes, we have an access control policy that was approved by the CEO in 2026.",
+      "factIds": [
+        "F22"
+      ],
+      "note": ""
+    },
+    "H34": {
+      "label": "yes",
+      "answer": "Yes, we sign a DPA that includes the EU Standard Contractual Clauses.",
+      "factIds": [
+        "F23"
+      ],
+      "note": ""
+    },
+    "H35": {
+      "label": "no",
+      "answer": "No, customer data is deleted within 90 days after contract end, not 30 days.",
+      "factIds": [
+        "F24"
+      ],
+      "note": ""
+    },
+    "H36": {
+      "label": "no",
+      "answer": "No, only the two founders have production access; no contractors or third parties do.",
+      "factIds": [
+        "F25"
+      ],
+      "note": ""
+    },
+    "H37": {
+      "label": "yes",
+      "answer": "Yes, we publish security.txt and a security@ address for vulnerability reporting.",
+      "factIds": [
+        "F26"
+      ],
+      "note": ""
+    },
+    "H38": {
+      "label": "no",
+      "answer": "No, we do not run a paid bug bounty programme.",
+      "factIds": [
+        "F26"
+      ],
+      "note": ""
+    },
+    "H39": {
+      "label": "no",
+      "answer": "No, we currently do not have cyber liability insurance.",
+      "factIds": [
+        "F27"
+      ],
+      "note": ""
+    },
+    "H40": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H41": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H42": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H43": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H44": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H45": {
+      "label": "needs_input",
+      "answer": "",
+      "factIds": [],
+      "note": ""
+    },
+    "H46": {
+      "label": "partial",
+      "answer": "We support SAML SSO on our Enterprise plan, but do not let customers enforce MFA for their users.",
+      "factIds": [
+        "F8",
+        "F7"
+      ],
+      "note": ""
+    }
+  },
+  "usage": {
+    "calls": 4,
+    "tokens": 11839
+  }
+}

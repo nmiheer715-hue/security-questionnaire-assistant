@@ -1,0 +1,33 @@
+{
+  "company": "Brightlane Analytics (made up): a 5-person B2B SaaS providing customer analytics for online shops. Hosted on Google Cloud.",
+  "note": "These are the founder's confirmed facts, written in their own words. Anything not listed here is unknown.",
+  "facts": [
+    { "id": "F1", "text": "No SOC 2 report yet. In October 2026 we engaged an auditor for a SOC 2 Type I audit; fieldwork is under way and we expect the report in March 2027. We are not ISO 27001 certified." },
+    { "id": "F2", "text": "An independent security firm ran an external penetration test of our app in May 2026. It found two medium-severity issues, and both were fixed in June 2026." },
+    { "id": "F3", "text": "Customer data lives in Google Cloud SQL (PostgreSQL) and Cloud Storage in europe-west1 (Belgium). Google encrypts it at rest by default with AES-256." },
+    { "id": "F4", "text": "The web app is served over HTTPS only, with TLS 1.2 or higher and HSTS turned on." },
+    { "id": "F5", "text": "Our app servers talk to Cloud SQL over Google's private network. We have not turned on TLS for that internal connection." },
+    { "id": "F6", "text": "All 5 staff have 2-step verification on Google Workspace and GitHub, enforced by admin policy. Google Cloud console access uses the same Google accounts, so it is covered too." },
+    { "id": "F7", "text": "Customers sign in with email and password or with 'Sign in with Google'. Our app has no MFA feature of its own, so customer admins cannot require MFA for their users." },
+    { "id": "F8", "text": "SAML single sign-on (tested with Okta and Azure AD) is only available on our Enterprise plan." },
+    { "id": "F9", "text": "Cloud SQL takes automated daily backups, kept for 30 days, with point-in-time recovery. We did a full restore drill in August 2026; it took 40 minutes." },
+    { "id": "F10", "text": "We have a written 3-page incident response plan from September 2026 that names the CTO as incident lead. We have never tested it, for example with a tabletop exercise." },
+    { "id": "F11", "text": "In February 2026 an API key for our email provider was accidentally pushed to a public GitHub repository for about 2 hours. We rotated the key. As far as we know, no customer data was accessed." },
+    { "id": "F12", "text": "Subprocessors: Google Cloud (hosting, EU), Postmark (transactional email, USA) and Stripe (billing, USA). Postmark receives our customers' users' names and email addresses." },
+    { "id": "F13", "text": "We never store, process or transmit card numbers; Stripe Checkout handles all payments." },
+    { "id": "F14", "text": "Only the 2 founders have access to production. We review production access every quarter; the last review was in October 2026." },
+    { "id": "F15", "text": "When someone leaves, we disable their Google Workspace account the same day, which also removes their Google Cloud and GitHub access." },
+    { "id": "F16", "text": "All staff complete an online security awareness course every January. The last one was in January 2026." },
+    { "id": "F17", "text": "We use 1Password for all company passwords and shared credentials, and every employee has an account." },
+    { "id": "F18", "text": "Staff only use company MacBooks for work. FileVault disk encryption is on for all of them, checked by our device management tool." },
+    { "id": "F19", "text": "Application and audit logs go to Google Cloud Logging and are kept for 400 days. Alerts for failed admin logins and IAM permission changes go to the CTO's phone." },
+    { "id": "F20", "text": "We do not have a web application firewall." },
+    { "id": "F21", "text": "Dependabot scans our code dependencies, and a weekly job scans our container images for known vulnerabilities." },
+    { "id": "F22", "text": "We have a written information security policy, acceptable use policy and access control policy. The CEO approved all three in 2026." },
+    { "id": "F23", "text": "We sign a Data Processing Agreement with any customer that asks. Our standard DPA includes the EU Standard Contractual Clauses for our US subprocessors." },
+    { "id": "F24", "text": "When a contract ends, we delete the customer's data within 90 days if they ask. Backups roll off after 30 days." },
+    { "id": "F25", "text": "We are 5 employees and use no contractors. Nobody outside the company has access to production." },
+    { "id": "F26", "text": "We publish a security contact (security.txt and a security@ address) for reporting vulnerabilities. We do not run a bug bounty programme and do not pay for reports." },
+    { "id": "F27", "text": "We do not have cyber liability insurance yet. We are collecting quotes." }
+  ]
+}
